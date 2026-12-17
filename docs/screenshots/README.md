@@ -1,0 +1,26 @@
+# 실제 서비스 화면
+
+2026-12-17에 배포 서비스 [줍줍 AI](https://jupjup-ai.duckdns.org)를 별도의 헤드리스 Chrome으로 촬영했다. 사용자 컴퓨터의 브라우저 화면과 로그인 세션은 사용하지 않았다.
+
+홈 화면은 비로그인 상태에서 촬영했다. 상담·탐색 화면은 제공받은 시연 계정의 저장 조건과 아래 예시 질문을 사용했다. 실제 화면의 일부 영역을 캡처했으며, 답변·검색 결과를 합성하거나 바꾸지 않았다. 로그인 입력 화면·계정 메뉴·비밀번호·세션 토큰은 포함하지 않았다.
+
+| 파일 | 내용 |
+| --- | --- |
+| [home.png](home.png) | 공개 홈 화면 |
+| [consultation-results.png](consultation-results.png) | 실제 상담 답변, 추천·추가 확인 후보 구분 |
+| [consultation-show-all.png](consultation-show-all.png) | 검색 후보 전체 건수와 모두 보기 버튼 |
+| [consultation-followup.png](consultation-followup.png) | 첫 번째 공고의 신청 방법 후속 질문과 원문 링크 |
+| [benefits-explore.png](benefits-explore.png) | 모두 보기로 이동한 탐색 화면과 상담 조건·전체 건수 |
+
+## 입력과 확인 결과
+
+1. “29살 서울 관악구 구직자예요. 취업 훈련 지원을 찾고 있어요.”
+   - 전체 52건, 기본 조건이 맞는 추천 10건, 추가 확인 후보 42건으로 응답했다. 상담에는 이 중 6개 공고를 먼저 표시했다.
+2. “첫 번째 공고는 어떻게 신청하나요?”
+   - 앞서 표시한 한국폴리텍대학 직업훈련 공고를 이어서 설명하고 공고 원문 링크를 제공했다.
+3. “검색 후보 52건 모두 보기” 클릭
+   - 상담 조건이 적용된 탐색 화면으로 이동했다. 화면의 전체 건수는 52건이었고 첫 페이지에서 20개 공고가 로드됐다.
+
+시연 계정에 저장된 조건도 검색에 사용했다.
+
+이 자료는 [검증 증거](https://github.com/joel10195/aio-03-p3-1team-backend/blob/main/docs/evidence/README.md)의 기존 장애 시험·API 통합 테스트와 별도로 실행한 실제 UI 사용 예시다. 전체 시험 범위는 [검증 범위와 한계](https://github.com/joel10195/aio-03-p3-1team-backend/blob/main/docs/02-deployment-and-recovery.md#9-검증-범위와-한계)에 정리했다.
